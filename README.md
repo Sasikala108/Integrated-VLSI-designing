@@ -134,7 +134,7 @@ During my internship period, I participated in multiple community-oriented activ
 
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/0fde2b8e-858c-4ec2-a0cc-e49451562e5b"
+<img src="https://github.com/Sasikala108/Integrated-VLSI-designing/blob/773cdba77ae82f166e9a54e2e9e44146a90ee84a/planting.jpeg"
 alt="Community Service Photo 1" width="30%">
 <img src="https://github.com/Sasikala108/Integrated-VLSI-designing/blob/44c6385f3016cf33fb641e7c8149ce00a4387977/donating.jpeg"
 alt="Community Service Photo 2" width="30%">
