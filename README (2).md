@@ -81,7 +81,7 @@
 This project involved the functional verification of a Vending Machine Controller IP using SystemVerilog and the UVM methodology, based on the provided design specification. A structured UVM testbench was developed, including sequences, drivers, monitors, and scoreboards, to validate key functionalities such as configuration handling, item selection, currency processing, and output generation across different modes of operation. Directed and randomized test scenarios were executed to ensure compliance with the specification, and waveform-based debugging was performed to analyze and resolve DUT versus expected behavior mismatches. This project strengthened my understanding of UVM-based verification flow, RTL behavior analysis, and systematic validation of digital designs.
 </p>
 <p>
-  <a href="https://github.com/Sasikala108/Integrated-VLSI-designing/blob/c98954ce92db620bb8b85c6b420efda96f6154ce/code_fixers_project_report_2.pdf<strong>→ View Full Project Report</strong></a>
+  <a href="https://github.com/Sasikala108/Integrated-VLSI-designing/blob/c98954ce92db620bb8b85c6b420efda96f6154ce/code_fixers_project_report_2.pdf"<strong>→ View Full Project Report</strong></a>
 </p>
 
 
